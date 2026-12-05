@@ -24,7 +24,7 @@
     <td width="50%" valign="top">
 
 #### 🚀 What I Do
-- 💻 **Full-Stack Web**: Building production apps with **Next.js, React, Node.js, & TypeScript**.
+- 💻 **Backend**: Building production apps with **Node.js, JavaScript & TypeScript, Express**.
 - 📱 **Mobile Engineering**: Developing Android apps using **React Native & Kotlin**.
 - 🛡️ **AI & LLM Safety**: Hardening prompt boundaries and guardrails against real-world prompt injection risks.
     </td>
